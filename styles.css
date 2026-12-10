@@ -1,0 +1,14 @@
+body {
+    background-color: pink;
+}
+h1 {
+    border: 2px;
+    background-color:beige
+}
+li {
+    font-size: 20px;
+}
+img {
+    height: 175px;
+    width: 200px;
+}
